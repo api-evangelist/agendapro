@@ -1,0 +1,148 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://agendapro.com/en/planes
+sources:
+- https://agendapro.com/en/planes
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Individual
+published: true
+note: 'Tier prices render as ''From: $ Month / USD'' with the numeric value missing from the extracted
+  text; only add-on products show numbers. API Access is a feature of the Pro plan. Annual option advertised
+  as ''Get 2 months Free''.'
+plan_count: 8
+currency: USD
+plans:
+- name: Individual
+  price_text: 'From: $ Month / USD'
+  currency: USD
+  period: month
+  unit: 1 profesional
+  included_quota: Online appointment schedule and unlimited classes, Customer Management and CRM, Automatic
+    Reminders, 500 monthly marketing emails, Management Reports, Daily notifications and alerts, 50 free
+    Whatsapp reminders per month
+- name: Essential
+  price_text: 'From: $ Month / USD'
+  currency: USD
+  period: month
+  unit: 2-20 profesionales
+  included_quota: 'Todas las funcionalidades del plan individual, más: 1000 correos mensuales de marketing,
+    Inventario, Comisiones, 50 free Whatsapp reminders per month'
+- name: Premium
+  price_text: 'From: $ Month / USD'
+  currency: USD
+  period: month
+  unit: 2-20 profesionales
+  included_quota: 2000 monthly marketing emails, Satisfaction surveys, Customizable tabs, gift card, Budgets,
+    100 free Whatsapp reminders per month
+- name: Pro
+  price_text: 'From: $ Month / USD'
+  currency: USD
+  period: month
+  unit: 2-20 profesionales
+  included_quota: 5000 monthly marketing emails, API Access, Personalized support, Integration with Google
+    Analytics / Meta Pixel, 200 free Whatsapp reminders per month
+- name: Whatsapp (add-on)
+  price_text: From $ 7 / Month USD
+  price: 7
+  currency: USD
+  period: month
+  unit: 50 monthly messages
+  included_quota: 50 monthly messages.
+- name: Video conference (add-on)
+  price_text: From $ 11 / Month USD
+  price: 11
+  currency: USD
+  period: month
+  unit: 2,500-minute call pack
+  included_quota: 2,500-minute call pack.
+- name: Charly (add-on)
+  price_text: From $ 55 / Month USD
+  price: 55
+  currency: USD
+  period: month
+  included_quota: You only pay when it works for you!
+- name: Google Analytics / Meta Pixel integration
+  price_text: Contact us for pricing details
+  period: none
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - subscription
+  units:
+  - compute
+  - message
+  plans:
+  - name: Individual
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Essential
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Premium
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Pro
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Whatsapp (add-on)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - message
+    periods:
+    - month
+  - name: Video conference (add-on)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - month
+  - name: Charly (add-on)
+    access: other
+    model: subscription
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Google Analytics / Meta Pixel integration
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
